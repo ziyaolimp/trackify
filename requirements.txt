@@ -1,0 +1,8 @@
+# Yalnız analiz hissəsi (notebooks/ və src/) üçün. Tətbiqin (app/) özü heç nə quraşdırmağı tələb etmir.
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+matplotlib>=3.7
+joblib>=1.3
+# notebook-ları açmaq üçün:
+jupyterlab>=4.0

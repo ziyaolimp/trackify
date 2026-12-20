@@ -1,0 +1,13 @@
+item,model,folds,train_mae,test_mae,gap
+mürəbbə,baseline (last 7 days),5,,1.688,
+mürəbbə,OLS,5,1.344,1.676,0.331
+mürəbbə,Ridge alpha=0.1,5,1.345,1.674,0.329
+mürəbbə,Ridge alpha=1,5,1.352,1.662,0.311
+mürəbbə,Ridge alpha=10,5,1.419,1.631,0.212
+mürəbbə,Ridge alpha=100,5,1.497,1.615,0.117
+paxlava,baseline (last 7 days),5,,2.143,
+paxlava,OLS,5,1.939,2.015,0.076
+paxlava,Ridge alpha=0.1,5,1.94,2.013,0.073
+paxlava,Ridge alpha=1,5,1.947,1.993,0.045
+paxlava,Ridge alpha=10,5,2.082,1.95,-0.132
+paxlava,Ridge alpha=100,5,2.348,2.094,-0.254

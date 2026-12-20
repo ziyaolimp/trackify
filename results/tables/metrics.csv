@@ -1,0 +1,3 @@
+item,train_days,test_days,mae_model,mae_baseline,better_than_baseline
+mürəbbə,106,14,1.815,1.582,False
+paxlava,106,14,1.964,2.153,True

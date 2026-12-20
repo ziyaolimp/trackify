@@ -1,0 +1,3 @@
+kind,n_tests,horizon_days,mae_forecast,mae_baseline,not_worse_than_baseline
+expense,9,14,9.68,17.21,True
+production,9,14,0.0,0.0,True
